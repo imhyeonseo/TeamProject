@@ -1,0 +1,27 @@
+body {
+    background-color: #eff6ff;
+    margin: 0;
+    padding: 0;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 15vh;
+}
+
+.blue {
+    background-color: rgb(219 234 254);
+    width: 30px;
+    height: 30px;
+    padding: 12px;
+    border-radius: 9999px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #1f2937;
+    margin-top: 25px;
+}
